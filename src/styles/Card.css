@@ -1,0 +1,140 @@
+.card-container {
+    background: var(--card-bg, #ffffff);
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: 12px;
+    padding: 16px;
+    width: 100%;
+    max-width: 320px;
+    box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05), 0 2px 4px -1px rgba(0, 0, 0, 0.03);
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform 0.2s, box-shadow 0.2s;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+.card-container:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -2px rgba(0, 0, 0, 0.04);
+}
+
+.card-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin: 0;
+    color: var(--text-color, #1a202c);
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+.card-info {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.badge {
+    font-size: 0.75rem;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 9999px;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.state-pending {
+    background-color: #edf2f7;
+    color: #4a5568;
+}
+
+.state-inProgress {
+    background-color: #ebf8ff;
+    color: #2b6cb0;
+}
+
+.state-done {
+    background-color: #f0fff4;
+    color: #2f855a;
+}
+
+.card-timer {
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: #718096;
+    font-variant-numeric: tabular-nums;
+}
+
+.card-actions {
+    margin-top: 4px;
+    display: flex;
+    gap: 8px;
+}
+
+.btn {
+    font-family: inherit;
+    font-size: 0.875rem;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.2s, color 0.2s;
+    width: 100%;
+    text-align: center;
+}
+
+.btn-start {
+    background-color: #3182ce;
+    color: #ffffff;
+}
+
+.btn-start:hover {
+    background-color: #2b6cb0;
+}
+
+.btn-complete {
+    background-color: #ecc94b;
+    color: #1a202c;
+}
+
+.btn-complete:hover {
+    background-color: #d69e2e;
+}
+
+.btn-delete {
+    background-color: #fed7d7;
+    color: #9b2c2c;
+}
+
+.btn-delete:hover {
+    background-color: #feb2b2;
+}
+
+@media (prefers-color-scheme: dark) {
+    .card-container {
+        --card-bg: #1f2028;
+        --text-color: #f3f4f6;
+        --border-color: #2e303a;
+    }
+    .state-pending {
+        background-color: #2d3748;
+        color: #cbd5e0;
+    }
+    .state-inProgress {
+        background-color: #1a365d;
+        color: #90cdf4;
+    }
+    .state-done {
+        background-color: #1c4532;
+        color: #9ae6b4;
+    }
+    .btn-delete {
+        background-color: #742a2a;
+        color: #fed7d7;
+    }
+    .btn-delete:hover {
+        background-color: #9b2c2c;
+    }
+}
