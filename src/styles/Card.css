@@ -138,3 +138,25 @@
         background-color: #9b2c2c;
     }
 }
+
+.btn-details {
+    background-color: #4a5568;
+    color: #ffffff;
+}
+
+.btn-details:hover {
+    background-color: #2d3748;
+}
+
+.comments-badge {
+    background-color: #edf2f7;
+    color: #4a5568;
+    text-transform: none; /* Do not uppercase the comment text */
+}
+
+@media (prefers-color-scheme: dark) {
+    .comments-badge {
+        background-color: #2d3748;
+        color: #cbd5e0;
+    }
+}
